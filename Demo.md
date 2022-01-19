@@ -5,3 +5,6 @@ Demo , demo , demo
 
 ### Demo
 
+coins | stamps | antiques |
+--- | --- | --- |
+
